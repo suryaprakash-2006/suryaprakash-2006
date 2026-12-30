@@ -23,14 +23,21 @@ Built features and REST APIs for a Workforce & Operations Management System usin
 
 ## 🚀 Featured Projects
 
+### 💻 Software Engineering
+
 | Project | What it does | Tech |
 |---|---|---|
 | [**StreamNet**](https://github.com/suryaprakash-2006/StreamNet) | Benchmarks TCP vs UDP video streaming under degraded network conditions | Python, Sockets, FastAPI |
-| [**LeaseLens**](https://github.com/suryaprakash-2006/Lease-Lens) | Rental and lease management with rent price prediction | React, Node.js, MongoDB, FastAPI, scikit-learn |
 | [**LLMGovernance**](https://github.com/suryaprakash-2006/llm-governance-proxy) | Policy layer for local LLMs with role-based access, rate limits and audit logs | Java, Swing, Ollama |
-| [**RoamMates**](https://github.com/suryaprakash-2006/RoamMates-Bonds-Bikes-Bucks) | Group trip expense tracking and settlement | PHP, MySQL, Bootstrap |
+| [**PrepForge**](https://github.com/suryaprakash-2006/PrepForge) | Internship preparation tracker for a 12-week roadmap, daily tasks and mock interviews | Python |
 
-**More ML work:** battery health prediction with XGBoost on NASA data (MAE 1.86%, R² 0.92), and contributions to EcoSentinel AI, an environmental monitoring platform using YOLO11.
+### 🤖 Machine Learning
+
+| Project | What it does | Tech |
+|---|---|---|
+| [**LeaseLens**](https://github.com/suryaprakash-2006/Lease-Lens) | Rent price prediction served inside a full-stack rental management app | scikit-learn, FastAPI, React, Node.js, MongoDB |
+| **BattWin-Verify** | Battery health prediction on NASA data (MAE 1.86%, R² 0.92) | XGBoost, Pandas, scikit-learn |
+| **EcoSentinel AI** | Contributed to environmental monitoring with waste detection and water-quality classification | YOLO11, Random Forest, Flask, React |
 
 ## 🛠️ Tech Stack
 
