@@ -36,8 +36,8 @@ Built features and REST APIs for a Workforce & Operations Management System usin
 | Project | What it does | Tech |
 |---|---|---|
 | [**LeaseLens**](https://github.com/suryaprakash-2006/Lease-Lens) | Rent price prediction served inside a full-stack rental management app | scikit-learn, FastAPI, React, Node.js, MongoDB |
-| **BattWin-Verify** | Battery health prediction on NASA data (MAE 1.86%, R² 0.92) | XGBoost, Pandas, scikit-learn |
-| **EcoSentinel AI** | Contributed to environmental monitoring with waste detection and water-quality classification | YOLO11, Random Forest, Flask, React |
+| [**BattWin-Verify**](https://github.com/swethasenthil09/Battwin-verify_mvp) | Team project: reliability-aware battery health and remaining life analysis on NASA data (SoH MAE ≈1.86%, R² ≈0.92 on a held-out battery) | XGBoost, Pandas, scikit-learn |
+| [**EcoSentinel AI**](https://github.com/swarnamithra14/EcoSentinel-AI) | Team project: contributed to environmental monitoring with waste detection and water-quality classification | YOLO11, Random Forest, Flask, React |
 
 ## 🛠️ Tech Stack
 
